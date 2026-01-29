@@ -1,0 +1,22 @@
+# 凭证和敏感信息
+.credentials.json
+
+# 缓存和临时文件
+cache/
+paste-cache/
+telemetry/
+statsig/
+debug/
+shell-snapshots/
+
+# 历史记录（太大且包含隐私）
+history.jsonl
+stats-cache.json
+
+# 会话和项目特定数据
+projects/
+todos/
+plans/
+file-history/
+downloads/
+plugins/marketplaces/
